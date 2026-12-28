@@ -95,7 +95,7 @@
         $('#lista-vazia').hidden = m.length > 0;
       }
       $('span', enviar).textContent = !m.length ? 'Pedir orçamento no WhatsApp' : m.length > 1 ? 'Pedir ' + m.length + ' peças no WhatsApp' : m[0].value === 'Outra peça' ? 'Pedir peça no WhatsApp' : 'Pedir ' + m[0].value.toLowerCase() + ' no WhatsApp';
-      enviar.href = link(['Olá! Vim pelo site e quero um orçamento.', (nomes.length > 1 ? 'Peças: ' : 'Peça: ') + nomes.join(', '), 'Veículo: ' + carro.value.trim(), 'Vocês têm disponível? Qual o valor com frete?'].join('\n'));
+      enviar.href = link(['Olá! Vim pelo site e quero um orçamento.', (nomes.length > 1 ? 'Peças: ' : 'Peça: ') + nomes.join(', '), 'Veículo: ' + carro.value.trim()].join('\n'));
       const fixo = $('.barra a'); if (fixo) { fixo.href = enviar.href; $('span', fixo).textContent = $('span', enviar).textContent; }
     }
     function ficha(i) {
